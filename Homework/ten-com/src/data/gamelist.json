@@ -1,0 +1,37 @@
+[
+    {
+        "id": 1,
+        "img": "./gameimgs/telextounicode.png",
+        "name": "Telex to Unicode Text",
+        "description": "Bạn nối cách gõ telex với ký tự tiếng việt",
+        "play": "TelexToUnicode"
+    },
+    {
+        "id": 2,
+        "img": "./gameimgs/whofaster.png",
+        "name": "Who run faster",
+        "description": "Dùng chuột hoặc phím 'Enter' để đua xem ai đến đích sớm hơn",
+        "play": "WhoFaster"
+    },
+    {
+        "id": 3,
+        "img": "./gameimgs/default.png",
+        "name": "Unknown",
+        "description": "Game chưa phát triển",
+        "play": "Unknown"
+    },
+    {
+        "id": 4,
+        "img": "./gameimgs/default.png",
+        "name": "Unknown",
+        "description": "Game chưa phát triển",
+        "play": "Unknown"
+    },
+    {
+        "id": 5,
+        "img": "./gameimgs/default.png",
+        "name": "Unknown",
+        "description": "Game chưa phát triển",
+        "play": "Unknown"
+    }
+]

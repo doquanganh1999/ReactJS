@@ -1,0 +1,27 @@
+.act{
+    width: 80%;
+    margin-left: 10%;
+    margin-right: 10%;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+.left{
+    width: 40%;
+    align-items:end;
+}
+.left p{
+    width: 100px;
+}
+.linearea{
+    width: 20%;
+}
+.right{
+    width: 40%;
+    align-items:start;
+}
+.right p{
+    width: 100px;
+}
+.act-show{
+    display: flex;
+}

@@ -36,3 +36,10 @@
     transform: rotate(360deg);
   }
 }
+
+.game-list{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items:baseline;
+}

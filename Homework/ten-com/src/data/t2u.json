@@ -1,0 +1,35 @@
+[
+    {
+        "id": 1,
+        "left": [
+            "ee",
+            "uw",
+            "ow",
+            "ys"
+        ],
+        "right": [
+            "ư",
+            "ê",
+            "ý",
+            "ơ"
+        ],
+        "correct": [
+            {
+                "left": "ee",
+                "right": "ê"
+            },
+            {
+                "left": "uw",
+                "right": "ư"
+            },
+            {
+                "left": "ow",
+                "right": "ơ"
+            },
+            {
+                "left": "ys",
+                "right": "ý"
+            }
+        ]
+    }
+]
