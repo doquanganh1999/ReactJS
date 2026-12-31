@@ -1,38 +1,143 @@
+.app-shell {
+  display: flex;
+  min-height: 100vh;
+  flex-direction: column;
+}
+
+.site-header {
+  padding: 18px 24px;
+  background: #1f3a5f;
+  color: #fff;
+}
+
+.site-header-content {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.site-brand,
+.site-tagline,
+.site-footer p {
+  margin: 0;
+}
+
+.site-brand {
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.site-tagline {
+  margin-top: 4px;
+  color: #d7e3f2;
+  font-size: 0.9rem;
+}
+
 .App {
+  width: 100%;
+  max-width: 1200px;
+  box-sizing: border-box;
+  flex: 1;
+  margin: 0 auto;
   text-align: center;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.site-footer {
+  padding: 16px 24px;
+  background: #f1f3f5;
+  color: #555;
+  text-align: center;
+  font-size: 0.9rem;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.user-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  padding: 20px;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+.user {
+  text-align: left;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 20px;
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+.user-code,
+.user-detail-code {
+  color: #666;
+}
+
+.user h2 {
+  text-align: center;
+}
+
+.user > img {
+  display: block;
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin: 0 auto 10px;
+}
+
+.popup-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
   display: flex;
-  flex-direction: column;
   align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  padding: 20px;
+  background: rgba(0, 0, 0, 0.55);
 }
 
-.App-link {
-  color: #61dafb;
+.user-detail {
+  position: relative;
+  width: min(620px, 100%);
+  max-height: calc(100vh - 40px);
+  overflow-y: auto;
+  box-sizing: border-box;
+  padding: 28px;
+  border-radius: 12px;
+  background: #fff;
+  text-align: left;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.25);
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.user-detail > img {
+  display: block;
+  width: 120px;
+  height: 120px;
+  margin: 0 auto 10px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.user-detail h2,
+.user-detail-code {
+  text-align: center;
+}
+
+.user-detail-code {
+  color: #666;
+}
+
+.popup-close {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 36px;
+  height: 36px;
+  border: 0;
+  border-radius: 50%;
+  background: #eee;
+  font-size: 28px;
+  line-height: 28px;
+  cursor: pointer;
 }

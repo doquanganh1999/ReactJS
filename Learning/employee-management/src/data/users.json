@@ -1,0 +1,162 @@
+[
+  {
+    "code": "NV001",
+    "fullname": "Nguyễn Văn An",
+    "title": "Frontend Developer",
+    "phone": "0901234567",
+    "location": "Hà Nội",
+    "image": "https://i.pravatar.cc/150?img=12",
+    "education": [
+      "2017-2021: Đại học Bách khoa Hà Nội - Công nghệ thông tin",
+      "2022: Chứng chỉ React Professional"
+    ],
+    "workExperience": [
+      "2021-2023: Frontend Developer tại Công ty ABC",
+      "2023-nay: Frontend Developer tại Công ty XYZ"
+    ],
+    "achievements": [
+      "Tối ưu hiệu năng ứng dụng, giảm 35% thời gian tải trang",
+      "Nhân viên xuất sắc năm 2024"
+    ]
+  },
+  {
+    "code": "NV002",
+    "fullname": "Trần Thị Bình",
+    "title": "UI/UX Designer",
+    "phone": "0912345678",
+    "location": "Hồ Chí Minh",
+    "image": "https://i.pravatar.cc/150?img=32",
+    "education": [
+      "2016-2020: Đại học Mỹ thuật Công nghiệp - Thiết kế đồ họa",
+      "2021: Chứng chỉ Google UX Design"
+    ],
+    "workExperience": [
+      "2020-2022: UI Designer tại Công ty DEF",
+      "2022-nay: UI/UX Designer tại Công ty GHI"
+    ],
+    "achievements": [
+      "Thiết kế hệ thống trải nghiệm cho hơn 20 dự án",
+      "Giải nhất cuộc thi thiết kế nội bộ 2023"
+    ]
+  },
+  {
+    "code": "NV003",
+    "fullname": "Lê Minh Châu",
+    "title": "Backend Developer",
+    "phone": "0923456789",
+    "location": "Đà Nẵng",
+    "image": "https://i.pravatar.cc/150?img=47",
+    "education": [
+      "2015-2019: Đại học Bách khoa Đà Nẵng - Kỹ thuật phần mềm",
+      "2020: Chứng chỉ Java Spring Professional"
+    ],
+    "workExperience": [
+      "2019-2022: Java Developer tại Công ty JKL",
+      "2022-nay: Backend Developer tại Công ty MNO"
+    ],
+    "achievements": [
+      "Xây dựng API phục vụ 100 nghìn người dùng",
+      "Tối ưu truy vấn, giảm 50% thời gian xử lý"
+    ]
+  },
+  {
+    "code": "NV004",
+    "fullname": "Phạm Quốc Dũng",
+    "title": "Project Manager",
+    "phone": "0934567890",
+    "location": "Hà Nội",
+    "image": "https://i.pravatar.cc/150?img=11",
+    "education": [
+      "2014-2018: Đại học Ngoại thương - Quản trị kinh doanh",
+      "2022: Chứng chỉ PMP"
+    ],
+    "workExperience": [
+      "2018-2021: Scrum Master tại Công ty PQR",
+      "2021-nay: Project Manager tại Công ty STU"
+    ],
+    "achievements": [
+      "Triển khai 12 dự án phần mềm đúng tiến độ",
+      "Cải thiện hiệu suất nhóm thêm 25%"
+    ]
+  },
+  {
+    "code": "NV005",
+    "fullname": "Hoàng Thu Hà",
+    "title": "Business Analyst",
+    "phone": "0945678901",
+    "location": "Cần Thơ",
+    "image": "https://i.pravatar.cc/150?img=45",
+    "education": [
+      "2016-2020: Đại học Cần Thơ - Hệ thống thông tin",
+      "2021: Chứng chỉ Business Analysis Foundation"
+    ],
+    "workExperience": [
+      "2020-2023: Business Analyst tại Công ty VWX",
+      "2023-nay: Senior Business Analyst tại Công ty YZA"
+    ],
+    "achievements": [
+      "Hoàn thành phân tích yêu cầu cho 8 hệ thống lõi",
+      "Giảm 30% sai lệch giữa yêu cầu và sản phẩm"
+    ]
+  },
+  {
+    "code": "NV006",
+    "fullname": "Vũ Gia Khanh",
+    "title": "Mobile Developer",
+    "phone": "0956789012",
+    "location": "Hải Phòng",
+    "image": "https://i.pravatar.cc/150?img=13",
+    "education": [
+      "2017-2021: Đại học Hàng hải - Công nghệ thông tin",
+      "2022: Chứng chỉ Android Developer"
+    ],
+    "workExperience": [
+      "2021-2023: Android Developer tại Công ty BCD",
+      "2023-nay: Mobile Developer tại Công ty EFG"
+    ],
+    "achievements": [
+      "Phát hành ứng dụng đạt hơn 500 nghìn lượt tải",
+      "Tối ưu ứng dụng, tăng tỷ lệ giữ chân người dùng"
+    ]
+  },
+  {
+    "code": "NV007",
+    "fullname": "Đỗ Ngọc Linh",
+    "title": "QA Engineer",
+    "phone": "0967890123",
+    "location": "Hồ Chí Minh",
+    "image": "https://i.pravatar.cc/150?img=44",
+    "education": [
+      "2017-2021: Đại học Công nghệ TP.HCM - Khoa học máy tính",
+      "2022: Chứng chỉ ISTQB Foundation"
+    ],
+    "workExperience": [
+      "2021-2023: Tester tại Công ty HIJ",
+      "2023-nay: QA Engineer tại Công ty KLM"
+    ],
+    "achievements": [
+      "Xây dựng bộ test tự động trên 500 test case",
+      "Giảm 40% lỗi phát sinh trên môi trường production"
+    ]
+  },
+  {
+    "code": "NV008",
+    "fullname": "Bùi Thành Nam",
+    "title": "DevOps Engineer",
+    "phone": "0978901234",
+    "location": "Đà Nẵng",
+    "image": "https://i.pravatar.cc/150?img=14",
+    "education": [
+      "2015-2019: Đại học Bách khoa Đà Nẵng - Mạng máy tính",
+      "2021: Chứng chỉ AWS Certified Solutions Architect"
+    ],
+    "workExperience": [
+      "2019-2022: System Administrator tại Công ty NOP",
+      "2022-nay: DevOps Engineer tại Công ty QRS"
+    ],
+    "achievements": [
+      "Dựng CI/CD cho 15 dự án",
+      "Nâng uptime hệ thống lên 99.9%"
+    ]
+  }
+]
